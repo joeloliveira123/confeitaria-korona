@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /*
+   * Palette Proposal (RGB triplets for Tailwind alpha support).
+   * Adjust these values if an authorized official logo defines another identity.
+   */
+  --color-ivory-50: 250 246 238;      /* #FAF6EE */
+  --color-ivory-100: 255 253 248;     /* #FFFDF8 */
+  --color-ivory-200: 242 234 224;     /* #F2EAE0 */
+  --color-ivory-300: 221 209 194;     /* #DDD1C2 */
+
+  --color-espresso-700: 101 78 69;    /* #654E45 */
+  --color-espresso-800: 66 47 40;     /* #422F28 */
+  --color-espresso-900: 47 32 27;     /* #2F201B */
+  --color-espresso-950: 34 22 18;     /* #221612 */
+
+  --color-burgundy-500: 138 43 58;    /* #8A2B3A */
+  --color-burgundy-600: 123 34 49;    /* #7B2231 */
+  --color-burgundy-700: 109 29 42;    /* #6D1D2A */
+  --color-burgundy-800: 84 20 31;     /* #54141F */
+
+  --color-gold-400: 197 155 87;       /* #C59B57 */
+  --color-gold-500: 168 126 62;       /* #A87E3E */
+  --color-gold-600: 125 91 38;        /* #7D5B26 */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--color-ivory-50));
+    color: rgb(var(--color-espresso-950));
+  }
+
+  body {
+    background-color: rgb(var(--color-ivory-50));
+    color: rgb(var(--color-espresso-950));
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), Georgia, serif;
+    color: rgb(var(--color-espresso-950));
+    letter-spacing: -0.015em;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid rgb(var(--color-burgundy-700));
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* Classic pastry-box hairline framing */
+  .patisserie-frame {
+    position: relative;
+    background-color: rgb(var(--color-ivory-100));
+    border: 1px solid rgb(var(--color-ivory-300));
+    box-shadow: 0 10px 30px -18px rgba(34, 22, 18, 0.16);
+  }
+
+  .patisserie-frame-double {
+    position: relative;
+    background-color: rgb(var(--color-ivory-100));
+    border: 1px solid rgb(var(--color-ivory-300));
+    box-shadow:
+      inset 0 0 0 5px rgb(var(--color-ivory-100)),
+      inset 0 0 0 6px rgb(var(--color-gold-500) / 0.28),
+      0 14px 36px -20px rgba(34, 22, 18, 0.16);
+  }
+
+  .btn-burgundy {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-burgundy-700 px-5 py-3 text-sm font-medium tracking-wide text-ivory-100 transition-colors duration-200 hover:bg-burgundy-800 focus-visible:ring-2 focus-visible:ring-burgundy-700 focus-visible:ring-offset-2 focus-visible:ring-offset-ivory-50;
+  }
+
+  .btn-outline-espresso {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-espresso-800/35 bg-ivory-100 px-5 py-3 text-sm font-medium tracking-wide text-espresso-950 transition-colors duration-200 hover:border-burgundy-700 hover:bg-ivory-200/70 hover:text-burgundy-800;
+  }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Moldura clássica dupla de confeitaria europeia -->
+  <circle cx="32" cy="32" r="29" stroke="#A87E3E" stroke-width="1.4" />
+  <circle cx="32" cy="32" r="25.5" stroke="#6D1D2A" stroke-width="0.9" stroke-opacity="0.45" />
+
+  <!-- Ornamentos cardinais em losango -->
+  <path d="M32 1.5L33.8 3.3L32 5.1L30.2 3.3L32 1.5Z" fill="#6D1D2A" />
+  <path d="M32 58.9L33.8 60.7L32 62.5L30.2 60.7L32 58.9Z" fill="#6D1D2A" />
+
+  <!-- Joia superior da coroa -->
+  <path d="M32 12L34.4 15.2L32 18.4L29.6 15.2L32 12Z" fill="#6D1D2A" />
+
+  <!-- Coroa estilizada de três pontas -->
+  <path
+    d="M17.5 34.5L15 21.5L24.5 27.5L32 19.8L39.5 27.5L49 21.5L46.5 34.5H17.5Z"
+    fill="#6D1D2A"
+    fill-opacity="0.1"
+    stroke="#6D1D2A"
+    stroke-width="1.8"
+    stroke-linejoin="round"
+  />
+  <!-- Pérolas nas pontas laterais -->
+  <circle cx="15" cy="20" r="1.7" fill="#A87E3E" />
+  <circle cx="49" cy="20" r="1.7" fill="#A87E3E" />
+
+  <!-- Base e ondas de massa folhada em camadas -->
+  <path d="M17 38.5H47" stroke="#A87E3E" stroke-width="1.6" stroke-linecap="round" />
+  <path
+    d="M19.5 42.5C23.5 40.5 27.5 44.5 32 42.5C36.5 40.5 40.5 44.5 44.5 42.5"
+    stroke="#6D1D2A"
+    stroke-width="1.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M23 46.8C26 45.2 29 48.2 32 46.8C35 45.2 38 48.2 41 46.8"
+    stroke="#A87E3E"
+    stroke-width="1.4"
+    stroke-linecap="round"
+  />
+</svg>
